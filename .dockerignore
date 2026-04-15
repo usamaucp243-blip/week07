@@ -1,0 +1,6 @@
+**/.git
+**/.parcel-cache
+**/dist
+**/node_modules
+**/.gitignore
+**/.dockerignore
